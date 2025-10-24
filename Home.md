@@ -10,3 +10,5 @@
     <i>how the Linux kernel came to be,</i> <br>
     <i>from its origins till today</i>
 </p>
+
+If you wish to contribute, please, visit the "Contribution guidelines" section.
