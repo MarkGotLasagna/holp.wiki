@@ -1,3 +1,6 @@
+> [!WARNING]
+> This is a Work In Progress section. 
+
 # How to contribute
 $$\text{\textbf{Contribution}, \textit{noun}}$$
 $$\text{"Something that you contribute or do to help produce or achieve something together with other people,}$$
