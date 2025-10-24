@@ -26,4 +26,6 @@ git sparse-checkout add Diagrams/Timeline.drawio
 ## Translation
 If you wish to translate the project into your language, a few scripts have been provided for text extraction and update. <br>
 They are located in the `Scripts` folder. To use them and create a translation, follow these simple steps (NOTE: you have to install [python](https://www.python.org/downloads/) first):
-1. Navigate into the project's root folder 
+1. Navigate into the project's root folder.
+2. Run `python ./Scripts/extract.py` to extract text from the original timeline.
+3. Open with any editor, the newly created JSON file (make sure to enable _word wrapping_).
