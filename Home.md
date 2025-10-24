@@ -10,8 +10,5 @@
     <i>from its origins till today</i>
 </p>
 
-> [!WARNING]
-> This is a Work In Progress section. 
-
 This page will serve important information about the project structure. <br>
 If you wish to contribute, please, visit the [Contribution guidelines](https://github.com/MarkGotLasagna/holp/wiki/Contribution-guidelines) section.
