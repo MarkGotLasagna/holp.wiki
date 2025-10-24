@@ -11,4 +11,4 @@
     <i>from its origins till today</i>
 </p>
 
-If you wish to contribute, please, visit the "Contribution guidelines" section.
+If you wish to contribute, please, visit the [Contribution guidelines](https://github.com/MarkGotLasagna/holp/wiki/Contribution-guidelines) section.
