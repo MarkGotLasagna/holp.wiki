@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://github.com/MarkGotLasagna/holp/blob/main/.github/HOLP-logo.png" width="150"> <br>
+    <img src="https://github.com/MarkGotLasagna/holp/blob/main/.github/HOLP-v1.png" width="150"> <br>
     <img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg">
     <img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red.svg"> <br>
     <img src="https://img.shields.io/badge/contributions-welcome-brightgreen.svg">
