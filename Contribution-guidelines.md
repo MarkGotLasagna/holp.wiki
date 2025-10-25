@@ -1,6 +1,7 @@
 # How to contribute
 $$\text{\textbf{Contribution}, \textit{noun}}$$
-$$\text{"Something that you contribute or do to help produce or achieve something together with other people, or to help make something successful."}$$
+$$\text{"Something that you contribute or do to help produce or achieve something together with other people,}$$
+$$\text{or to help make something successful."}$$
 
 Contribution to the HOLP repository is permitted to _anyone_, as far as the rules allow. One of the main goals of an open-source project is the collaboration between peers. To collaborate effectively and painlessly, please keep an adult and civil tone.
 
