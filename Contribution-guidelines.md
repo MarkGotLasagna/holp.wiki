@@ -11,6 +11,7 @@ To get started, fork the repository first.
 <p align="center">
     <img src="https://github.com/MarkGotLasagna/holp/blob/main/.github/Translation.svg" width="200"> <br>
 </p>
+
 There are two ways you can contribute translations to HOLP. The first one is the less tedious method and suggested one. The second one makes use of some Python scripts located in the `Scripts` directory. You may ignore the below indications as long as the result is the same: a newly translated `.drawio` diagram that is almost identical to the original English version, that follows these rules.
 * The translated diagram must be located inside the `Diagrams` directory.
 * The diagram must be suffixed with a [ISO 639-2](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) 3-letter language code.
