@@ -3,8 +3,10 @@ $$\text{\textbf{Contribution}, \textit{noun}}$$
 $$\text{"Something that you contribute or do to help produce or achieve something together with other people,}$$
 $$\text{or to help make something successful."}$$
 
-> [!INFO]
-> Contribution to the HOLP repository is permitted to _anyone_, as far as the rules allow. Given the project's nature, the repository presently contains little to no code. It could be argued this is a "misuse" or "wasteful" use of GitHub's resources, but keep in mind, versioning of SVGs is a concept and helps a lot in preserving changes and so, past releases. If you have better hosting solutions that are free and keep the nature of the project unchanged (everything is accessible), please create an issue for the matter.
+> [!NOTE]
+> Given the project's nature, the repository presently contains little to no code. It could be argued this is a "misuse" or "wasteful" use of GitHub's resources, but keep in mind, versioning of SVGs is a concept and helps a lot in preserving changes and so, past releases. If you have better hosting solutions that are free and keep the nature of the project unchanged (everything is accessible), please create an issue for the matter.
+
+Contribution to the HOLP repository is permitted to _anyone_, as far as the rules allow. 
 
 To get started, fork the repository first.
 
