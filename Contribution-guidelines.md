@@ -10,10 +10,10 @@ Contribution to the HOLP repository is permitted to _anyone_, as far as the rule
 
 To get started, fork the repository first.
 
+## Cards
+You may propose additions, deletions or changes to the cards section. The cards section (the lower half of the timeline) shows important events that marked the open-source community; events that shaped both the kernel and user space. To propose additions, deletions, or changes, use the ****Issues**** tab to open a new issue if no related issue already exists.
+
 ## Translating
-<p align="center">
-    <img src="https://github.com/MarkGotLasagna/holp/blob/main/.github/Translation.svg" width="200"> <br>
-</p>
 
 There are two ways you can contribute translations to HOLP. The first one is the less tedious method and suggested one. The second one makes use of some Python scripts located in the `Scripts` directory. You may ignore the below indications as long as the result is the same: a newly translated `.drawio` diagram that is almost identical to the original English version, that follows these rules.
 * The translated diagram must be located inside the `Diagrams` directory.
